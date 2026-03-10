@@ -1,0 +1,98 @@
+body{
+  margin: 0px;
+}
+*{
+    box-sizing: border-box;
+}
+nav{
+  background-color: darkblue;
+  box-shadow: 0 0 5px 3px rgba(0, 0,0, 0.5);
+  padding: 15px 0px 0px 0px;
+  position :fixed ;
+  top: 0;
+  width: 100%;
+  height: 72px;
+}
+#logo{
+  display: inline-block;
+  top: -12px;
+}
+.linkss{
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.logoname{
+  display: inline-block;
+  margin: 0;
+  position: relative;
+  color: white;  
+  top: -22px;
+  margin-left: 3px;
+}
+h2{
+  margin: 0;
+}
+#logoname{
+  display: inline-block;
+  font-size: 30px;
+}
+#firstltr{
+  color: gold;
+  display: inline-block;
+}
+#des{
+  display: inline-block;
+  margin-left: 45px;
+  font-size: 20px;
+}
+#home1{
+  margin-left: 700px;
+  display: inline-block;
+}
+.buttonn{
+  background-color: gold;
+  padding: 10px;
+  text-decoration: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  box-shadow: 2px 2px 1px black;
+}
+
+#maincontainer {
+  margin-top: 60px;
+  width: 98%;
+  padding: 20px;
+}
+#inventory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  justify-content: center; 
+}
+#requests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.item-card {
+
+  flex: 1 1 200px;     
+  max-width: 300px;    
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  box-sizing: border-box;
+  background: blue;
+}
+#dashboard {
+  padding: 20px;
+  display: inline-block;
+  background-color: blue;
+  color: rgb(255, 255, 255);
+}
+
+
+
+

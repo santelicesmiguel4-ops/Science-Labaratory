@@ -1,0 +1,224 @@
+body{
+  margin: 0px;
+}
+nav{
+  background-color: darkblue;
+  box-shadow: 0 0 5px 3px rgba(0, 0,0, 0.5);
+  padding: 15px 0px 0px 0px;
+  position :fixed ;
+  top: 0;
+  width: 100%;
+  height: 60px;
+}
+#logo{
+  display: inline-block;
+  top: -12px;
+}
+.linkss{
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.logoname{
+  display: inline-block;
+  margin: 0;
+  position: relative;
+  color: white;  
+  top: -22px;
+}
+h2{
+  margin: 0;
+}
+#logoname{
+  display: inline-block;
+  font-size: 30px;
+}
+#firstltr{
+  color: gold;
+  display: inline-block;
+}
+#des{
+  display: inline-block;
+  margin-left: 45px;
+  font-size: 20px;
+}
+#home1{
+  margin-left: 500px;
+  display: inline-block;
+}
+.buttonn{
+  background-color: gold;
+  padding: 10px;
+  text-decoration: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  box-shadow: 2px 2px 1px black;
+}
+.inventory {
+  margin-left: 20px;
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+  border-color: black;
+}
+.item-card {
+  padding: 15px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  justify-content: space-between;
+  gap: 8px;
+  border-style: solid;
+  border-color: black;
+  border-width: 2px;
+  background-color: darkblue;
+  box-shadow: 2px 2px 2px  black;
+}
+.item-card img {
+  width: 30%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: darkblue;
+}
+.item-info{
+  width: 280px;
+  min-height: 180px;
+  color: rgb(255, 230, 0);
+  text-transform: capitalize;
+  padding: 15px;
+}
+button{
+  margin-top: auto;
+  gap: 5px; 
+
+}
+#adminlogin{ 
+  color: gold;
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding-top: 10px;
+  margin-top: 5px;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+
+}
+#adminlogin h2{
+  margin-bottom: 30px;
+}
+#adminlogin button{
+background-color: gold;
+width: 200px;
+}
+#login2{
+  background-color: blue;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  height: 200px;
+  text-align: center;
+}
+#adminpass{
+  width: 200px;
+  height: 40px;
+
+}
+
+#floating2 {
+      display: none;       
+      position: fixed;     
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+      
+    }
+
+    #floating1 {
+      background: blue;
+      padding: 40px;
+      border-radius: 10px;
+      width: 300px;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+    #floating1 input {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+    }
+    #add-des{
+      color: gold;
+    }
+    .form1{
+      height: 25px;
+    }
+    .select1{
+    padding: 5px 5px;
+    margin-bottom: 10px;
+    }
+
+    .button2{
+      background-color: gold;
+      padding: 6px;
+    }
+
+
+#texthead{
+    margin-left: 200px;
+    font-size: 40px;
+}
+#reqform{
+  color: gold;
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding-top: 10px;
+  margin-top: 5px;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+#reqformcontent{
+ background-color: blue;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  
+}
+
+.reqbtn{
+    width: 300px;
+    height: 30px;
+}
+.b1{
+   padding: 10px;
+}
+#admincontrol{
+    display: none;
+}
+#add1{
+    display: none;
+}

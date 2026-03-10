@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="icon" href="logo.jpg">
+    <title>Inventory</title>
+    <link rel="stylesheet" href="inventory.css">
+</head>
+
+<body>
+
+<nav>
+        <div class="linkss">
+            <img src="logo.jpg" alt="" width="40px" id="logo">
+            <div class="logoname">
+            <strong><h2>
+            <div id="firstltr">M</div>ELCHORA
+            <div id="firstltr">A</div>QUINO 
+            <div id="firstltr">H</div>IGH
+            <div id="firstltr">S</div>CHOOL</div>
+            <br>
+            <div class="logoname" id="des">School's Science Inventory Laboratory System</h2></strong></div>
+        </div>
+           
+            <div class="logoname" id="home1">
+            <button class="buttonn" onclick="location.href='index.html'">Home</button>
+            <button class="buttonn" id="login1">Log-in as Admin</button>
+            <button class="buttonn" id="admincontrols" onclick="location.href='admincontrols.html'">Dashboard</button>
+            <button class="buttonn" id="add1">Add Items</button>
+            </div>
+            </div>
+
+
+   
+</nav>
+
+
+<div id="inventory" class="inventory"></div>
+
+
+<div id="floating2" style="display:none;">
+    <div id="floating1" enctype="multipart/form-data">
+        <h2 id="add-des">Add / Edit Item</h2>
+        <input type="file" id="img" accept="image/*">
+        <input type="text" class="form1" id="name" placeholder="Item Name">
+        <input type="number" class="form1" id="quantity" placeholder="Quantity" min="1">
+        <select class="select1" id="location">
+            <option value="" disabled selected hidden>Select Location</option>
+            <option value="Cabinet 1">Cabinet 1</option>
+            <option value="Cabinet 2">Cabinet 2</option>
+            <option value="Cabinet 3">Cabinet 3</option>
+            <option value="Cabinet 4">Cabinet 4</option>
+        </select>
+             <select class="select1" id="type">
+             <option value="" disabled selected hidden>Select Type</option>
+             <option value="returnable">Returnable</option>
+             <option value="consumable">Consumable</option>
+         </select>
+        <button id="save" class="button2">Save</button>
+        <button id="cancel" class="button2">Cancel</button>
+    </div>
+</div>
+
+
+<div id="reqform" style="display:none;" encType="multipart/form-data"> 
+    <div id="reqformcontent">
+        <h2>Request Form</h2>
+        <input type="text" id="reqname" placeholder="Full Name" required class="reqbtn">
+        <input type="text" id="section" placeholder="Grade and Section" required class="reqbtn">
+        <input type="text" id="lrn1" placeholder="LRN" required class="reqbtn" minlength="12" maxlength="12"> 
+        <input type="number" id="quantity1" placeholder="Quantity" min="1" required class="reqbtn">
+        <input type="number" id="days" placeholder="Days to be Borrowed" min="1" required class="reqbtn">
+        <br>
+        <button id="submitreq" class="b1">Submit</button>
+        <button id="cancelreq" class="b1">Cancel</button>
+    </div>
+</div>
+
+<div id="adminlogin">
+    <div id="login2">
+    <strong><h2>ADMIN LOG-IN</h2></strong>
+    <input type="password" placeholder="Enter Admin Password" id="adminpass"> 
+    <br>
+    <button id="submitpass" class="b1">Submit</button>
+    <br>
+    <button id="cancelpass" class="b1">Cancel</button>
+    </div>
+</div>
+
+<script src="inventory.js"></script>
+
+</body>
+</html>
+           
